@@ -5,3 +5,9 @@
 
 ## Class links
 ### Day 1
+- [The neural network zoo](https://www.asimovinstitute.org/neural-network-zoo/)
+- AWS what is series
+    - [What Is Agentic AI?](https://aws.amazon.com/what-is/agentic-ai/)
+    - [What is GPT?](https://aws.amazon.com/what-is/gpt/)
+    - [What are Transformers in Artificial Intelligence?](https://aws.amazon.com/what-is/transformers-in-artificial-intelligence/)
+- [Attention Is All You Need](https://arxiv.org/pdf/1706.03762)
