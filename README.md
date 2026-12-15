@@ -11,3 +11,4 @@
     - [What is GPT?](https://aws.amazon.com/what-is/gpt/)
     - [What are Transformers in Artificial Intelligence?](https://aws.amazon.com/what-is/transformers-in-artificial-intelligence/)
 - [Attention Is All You Need](https://arxiv.org/pdf/1706.03762)
+- [ReAct: Synergizing Reasoning and Acting in Language Models](https://research.google/blog/react-synergizing-reasoning-and-acting-in-language-models/)
