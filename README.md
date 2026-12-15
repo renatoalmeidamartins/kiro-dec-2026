@@ -23,3 +23,7 @@
 - Feature spec workflows
     - [Requirements-First](https://kiro.dev/docs/specs/feature-specs/requirements-first/)
     - [](https://kiro.dev/docs/specs/feature-specs/tech-design-first/)
+- [Steering](https://kiro.dev/docs/steering/)
+- [agents.md](https://agents.md/)
+- [AI-Driven Development Life Cycle: Reimagining Software Engineering](https://aws.amazon.com/blogs/devops/ai-driven-development-life-cycle/)
+- [AI-DLC - one core, many harnesses](https://github.com/awslabs/aidlc-workflows/tree/main)
