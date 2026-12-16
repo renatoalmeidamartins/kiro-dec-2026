@@ -64,3 +64,5 @@
 - Built-in tools
     - [Kiro tools reference](https://kiro.dev/docs/tools/)
     - [Full configuration details for the built-in tools](https://kiro.dev/docs/reference/built-in-tools/)
+- [Enterprise management](https://kiro.dev/docs/enterprise/enterprise-management/)
+- [OWASP Top 10 For Agentic Applications 2026](https://genai.owasp.org/top-10-for-agentic-applications-2026/)
