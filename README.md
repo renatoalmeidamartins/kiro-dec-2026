@@ -47,3 +47,15 @@
 - [Govern AI agent tool access with Amazon Bedrock AgentCore Gateway](https://aws.amazon.com/blogs/machine-learning/govern-ai-agent-tool-access-with-amazon-bedrock-agentcore-gateway/)
 - [Search for tools in your AgentCore gateway with a natural language query](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/gateway-using-mcp-semantic-search.html)
 - [Smithery - wereh you can see tools of listed MCPs](https://www.smithery.ai/)
+- [MCP tools](https://kiro.dev/docs/mcp/usage/) - pay attention to the ability to disable individual tools
+- [Allow list for MCP servers](https://kiro.dev/docs/enterprise/governance/mcp/)
+- Powers 
+    - [Create powers](https://kiro.dev/docs/powers/create/)
+    - [Curated list of powers](https://kiro.dev/powers/)
+    - [Kiro powers repo](https://github.com/kirodotdev/powers)
+    - [Agent plugins specification](https://agent-plugins.org/specification)
+- [AWS Supports Agent Plugins: An Open Standard for Portable Agent Extensions](https://aws.amazon.com/blogs/opensource/aws-supports-agent-plugins-an-open-standard-for-portable-agent-extensions/)
+- [Agent plugin spec is now at v1.1.0](https://github.com/agentplugins/agent-plugins-spec/blob/main/spec/1.1.0.md) - with root support for hooks
+- Agentcore Registry - [Supported record types and descriptors](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry-supported-record-types.html)
+- [Kiro hook types](https://kiro.dev/docs/hooks/types/)
+- [Pre Tool Use](https://kiro.dev/docs/hooks/types/#pre-tool-use), switch to the CLI to see the matchers available (to filter the tools that it will apply to)
