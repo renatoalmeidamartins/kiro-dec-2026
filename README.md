@@ -59,3 +59,8 @@
 - Agentcore Registry - [Supported record types and descriptors](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry-supported-record-types.html)
 - [Kiro hook types](https://kiro.dev/docs/hooks/types/)
 - [Pre Tool Use](https://kiro.dev/docs/hooks/types/#pre-tool-use), switch to the CLI to see the matchers available (to filter the tools that it will apply to)
+- [Agent skills spec](https://agentskills.io/home)
+- [Custom agents configuration reference](https://kiro.dev/docs/custom-agents/configuration-reference/)
+- Built-in tools
+    - [Kiro tools reference](https://kiro.dev/docs/tools/)
+    - [Full configuration details for the built-in tools](https://kiro.dev/docs/reference/built-in-tools/)
