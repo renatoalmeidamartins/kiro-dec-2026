@@ -2,7 +2,7 @@
 
 ## Access to labs, courseware and survey
 - [Courseware and labs](https://us-east-1.student.classrooms.aws.training/class/ilt%23w8euExG45n2iaq2Z7THCgG)
-
+- For the survey, go to [myclass](https://myclass.skillbuilder.aws), go to "Past classes". There you will see the link to the survey and for downloading the certificate.
 ## Class links
 ### Day 1
 - [The neural network zoo](https://www.asimovinstitute.org/neural-network-zoo/)
